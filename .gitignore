@@ -1,0 +1,14 @@
+# KiCad local settings and lock files
+*.kicad_prl
+*.lck
+
+# Temporary and backup files
+*-backups/
+*.bak
+*.tmp
+*.swp
+
+# Operating system files
+Thumbs.db
+.DS_Store
+Desktop.ini
